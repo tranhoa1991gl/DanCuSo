@@ -1,11 +1,17 @@
 {
-  "version": "1.0.2.7",
+  "signature": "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",
+  "version": "1.0.2.15",
   "releaseNotes": [
-    "Nâng cấp tối ưu hệ thống"
+    "Từ phiên bản này, Dân Cư Số xác minh chữ ký của danh sách cập nhật và kiểm tra lại gói trước khi cài đặt.",
+    "Nâng cấp thư viện Excel, giữ nguyên dấu nháy đầu tên chức vụ khi xuất và nhập lại.",
+    "Sửa lỗi tải chức vụ khi mở Quản lý đoàn thể từ danh sách nhân khẩu.",
+    "Sửa lỗi tra cứu địa chỉ, đồng bộ chủ hộ, xem lịch sử và cảnh báo lưu trú khi các bảng dùng collation khác nhau.",
+    "Sửa lỗi tra cứu nhật ký công tác và lập sổ thuế cho hộ có đơn giá riêng.",
+    "Nếu một CCCD đang lưu trú ở cả hộ dân và cơ sở lưu trú, phần mềm chỉ cảnh báo và tiếp tục cập nhật. Các hồ sơ được giữ nguyên."
   ],
   "app": {
-    "url": "https://github.com/tranhoa1991gl/DanCuSo/releases/download/v1.0.2.7/DanCuSo.zip",
-    "sha256": "b8615ac04f87a534e413ed1740e1fc0dbe6944dc2fa6a73e31d5ce8d9e8d66a0"
+    "url": "https://github.com/tranhoa1991gl/DanCuSo/releases/download/v1.0.2.15/DanCuSo.zip",
+    "sha256": "0ce3719f48b0e6a0ffd13075150461604879c3777488ada850ec1929db7c69cb"
   },
   "sqlScripts": [
     {
@@ -22,6 +28,11 @@
       "migrationId": "20261013_thue_loai_tru_ho",
       "url": "https://raw.githubusercontent.com/tranhoa1991gl/DanCuSo/main/sql/20261013_thue_loai_tru_ho.sql",
       "sha256": "ac69e0bd7794bc6552f1bc7c37bd857254c1aaf9521773054a06301467d1c2f4"
+    },
+    {
+      "migrationId": "20261221_sua_xung_dot_collation_v3",
+      "url": "https://raw.githubusercontent.com/tranhoa1991gl/DanCuSo/main/sql/20261221_sua_xung_dot_collation.sql",
+      "sha256": "962d0c658c3ee53692d23d834783fc90f686fff550075c47774e53f6ed2ba2d3"
     }
   ]
 }
