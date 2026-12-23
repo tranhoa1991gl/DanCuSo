@@ -1,16 +1,15 @@
 {
-  "signature": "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",
-    "version":  "1.0.2.19",
+  "signature": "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",
+    "version":  "1.0.2.20",
     "releaseNotes":  [
-                         "Thêm tổng quan, thông báo hạn cư trú và danh sách hồ sơ cần rà soát.",
-                         "Chuyển, tách, nhập hộ thường trú. Thêm thùng rác và lịch sử chỉnh sửa.",
-                         "Hủy phiếu thu chi thông thường có lý do. Giữ thông tin phiếu cũ trong lịch sử chỉnh sửa.",
-                         "Sao lưu theo lịch khi quản trị viên mở phần mềm, kiểm tra phục hồi trên CSDL riêng.",
-                         "Giới hạn tài khoản Chỉ xem theo chức năng và khu vực. Cần cập nhật tất cả máy trước khi phân quyền."
+                         "Sửa lỗi không tải được thành viên khi mở Chuyển, tách, nhập hộ trên CSDL cũ.",
+                         "Tự bổ sung bảng và cột còn thiếu trên LocalDB và SQL Server khi quản trị viên đăng nhập.",
+                         "Cảnh báo các lượt lưu trú trùng CCCD để rà soát và tiếp tục cập nhật.",
+                         "Hãy sao lưu CSDL trước khi cập nhật và đăng nhập bằng tài khoản quản trị sau khi cài đặt."
                      ],
     "app":  {
-                "url":  "https://github.com/tranhoa1991gl/DanCuSo/releases/download/v1.0.2.19/DanCuSo.zip",
-                "sha256":  "51ae62a1d1a322a9f98405010053ed250bd2ef1641c8f51bcee0f60e17fdfc70"
+                "url":  "https://github.com/tranhoa1991gl/DanCuSo/releases/download/v1.0.2.20/DanCuSo.zip",
+                "sha256":  "6095708fb3717f5350b27cfd1fc0d399c3d6770e4f28173dfb4df97125c55e40"
             },
     "sqlScripts":  [
                        {
@@ -32,6 +31,11 @@
                            "migrationId":  "20261221_sua_xung_dot_collation_v3",
                            "url":  "https://raw.githubusercontent.com/tranhoa1991gl/DanCuSo/main/sql/20261221_sua_xung_dot_collation.sql",
                            "sha256":  "962d0c658c3ee53692d23d834783fc90f686fff550075c47774e53f6ed2ba2d3"
+                       },
+                       {
+                           "migrationId":  "20261223_bo_sung_cau_truc_cu",
+                           "url":  "https://raw.githubusercontent.com/tranhoa1991gl/DanCuSo/main/sql/20261223_bo_sung_cau_truc_cu.sql",
+                           "sha256":  "09816f14cd0a473cec4f1a71932498cd4ac28695362eb4af827a7d33592d9908"
                        },
                        {
                            "migrationId":  "20261223_quan_tri_dan_cu",
